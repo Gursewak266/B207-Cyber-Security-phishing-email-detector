@@ -1,0 +1,52 @@
+=======================================================
+   PHISHING EMAIL DETECTION – SUMMARY REPORT
+=======================================================
+   Report generated: 15 June 2026, 12:51:56
+=======================================================
+
+OVERVIEW
+----------------------------------------
+  Total emails analysed      : 3
+  Phishing emails detected   : 1
+  Safe emails detected        : 2
+  Phishing percentage         : 33.33%
+
+CONFIDENCE SCORES
+----------------------------------------
+  Average confidence (all)    : 93.20%
+  Average confidence (phish)  : 92.31%
+  Average confidence (safe)   : 93.65%
+
+MOST COMMON INDICATORS
+----------------------------------------
+  Urgent language             : 1
+  Suspicious URLs             : 1
+  Password-related words      : 1
+  Financial terms             : 1
+
+RECENT ANALYSIS RESULTS (last 10)
+----------------------------------------
+  ID: 3
+    Prediction : Safe Email
+    Confidence : 95.27%
+    URLs       : 0
+    Suspicious : 1
+    Date       : 2026-06-15 12:51:18
+
+  ID: 2
+    Prediction : Phishing Email
+    Confidence : 92.31%
+    URLs       : 1
+    Suspicious : 13
+    Date       : 2026-06-15 12:50:55
+
+  ID: 1
+    Prediction : Safe Email
+    Confidence : 92.03%
+    URLs       : 0
+    Suspicious : 1
+    Date       : 2026-06-15 12:39:45
+
+=======================================================
+   End of Report
+=======================================================
